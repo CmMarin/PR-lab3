@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    ports:
+      - "64188:64188"
+    environment:
+      - PORT=64188
+      - BOARD_FILE=boards/ab.txt
+    command: node dist/src/server.js
